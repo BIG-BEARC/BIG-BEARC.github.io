@@ -1,1 +1,0 @@
-(function(){"serviceWorker"in navigator&&location.protocol==="https:"&&window.addEventListener("load",function(){var o=new URL("./",window.quartzStaticUrl||location.href).href;navigator.serviceWorker.register(o+"sw.js",{scope:o}).catch(function(){})})})();
