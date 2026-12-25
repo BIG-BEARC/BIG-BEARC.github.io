@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>阿斟知识库</title>
+      <link>https://big-bearc.github.io</link>
+      <description>最近的10条笔记 on 阿斟知识库</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>阿斟知识库</title>
+    <link>https://big-bearc.github.io/</link>
+    <guid>https://big-bearc.github.io/</guid>
+    <description><![CDATA[ 自己的笔记库，公开分享的一部分。点进板块浏览，或用左侧搜索找内容。. ]]></description>
+    <pubDate>Fri, 25 Dec 2026 06:28:02 GMT</pubDate>
+  </item><item>
+    <title>业务知识</title>
+    <link>https://big-bearc.github.io/%E4%B8%9A%E5%8A%A1%E7%9F%A5%E8%AF%86/</link>
+    <guid>https://big-bearc.github.io/%E4%B8%9A%E5%8A%A1%E7%9F%A5%E8%AF%86/</guid>
+    <description><![CDATA[ 业务域的理解与沉淀 ]]></description>
+    <pubDate>Fri, 25 Dec 2026 06:28:02 GMT</pubDate>
+  </item><item>
+    <title>示例业务笔记</title>
+    <link>https://big-bearc.github.io/%E4%B8%9A%E5%8A%A1%E7%9F%A5%E8%AF%86/%E7%A4%BA%E4%BE%8B%E4%B8%9A%E5%8A%A1%E7%AC%94%E8%AE%B0</link>
+    <guid>https://big-bearc.github.io/%E4%B8%9A%E5%8A%A1%E7%9F%A5%E8%AF%86/%E7%A4%BA%E4%BE%8B%E4%B8%9A%E5%8A%A1%E7%AC%94%E8%AE%B0</guid>
+    <description><![CDATA[ 这是一篇示例笔记，展示业务知识板块的样子。以后这里放业务域的理解与沉淀。. ]]></description>
+    <pubDate>Fri, 25 Dec 2026 06:28:02 GMT</pubDate>
+  </item><item>
+    <title>工具方法</title>
+    <link>https://big-bearc.github.io/%E5%B7%A5%E5%85%B7%E6%96%B9%E6%B3%95/</link>
+    <guid>https://big-bearc.github.io/%E5%B7%A5%E5%85%B7%E6%96%B9%E6%B3%95/</guid>
+    <description><![CDATA[ 顺手的工具与做事方法 ]]></description>
+    <pubDate>Fri, 25 Dec 2026 06:28:02 GMT</pubDate>
+  </item><item>
+    <title>我的工具箱</title>
+    <link>https://big-bearc.github.io/%E5%B7%A5%E5%85%B7%E6%96%B9%E6%B3%95/%E6%88%91%E7%9A%84%E5%B7%A5%E5%85%B7%E7%AE%B1</link>
+    <guid>https://big-bearc.github.io/%E5%B7%A5%E5%85%B7%E6%96%B9%E6%B3%95/%E6%88%91%E7%9A%84%E5%B7%A5%E5%85%B7%E7%AE%B1</guid>
+    <description><![CDATA[  Obsidian：写笔记 Git + GitHub：存储与发布 Quartz：把笔记变成网站 . ]]></description>
+    <pubDate>Fri, 25 Dec 2026 06:28:02 GMT</pubDate>
+  </item><item>
+    <title>技术笔记</title>
+    <link>https://big-bearc.github.io/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/</link>
+    <guid>https://big-bearc.github.io/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/</guid>
+    <description><![CDATA[ 开发相关的记录与踩坑 ]]></description>
+    <pubDate>Fri, 25 Dec 2026 06:28:02 GMT</pubDate>
+  </item><item>
+    <title>中文搜索测试</title>
+    <link>https://big-bearc.github.io/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/%E4%B8%AD%E6%96%87%E6%90%9C%E7%B4%A2%E6%B5%8B%E8%AF%95</link>
+    <guid>https://big-bearc.github.io/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/%E4%B8%AD%E6%96%87%E6%90%9C%E7%B4%A2%E6%B5%8B%E8%AF%95</guid>
+    <description><![CDATA[ 这篇用来验证中文全文搜索：试试搜「蓝牙秤」「外设」「排坑」这些词。 蓝牙秤连接排坑的要领：先确认外设固件版本，再看串口波特率。. ]]></description>
+    <pubDate>Fri, 25 Dec 2026 06:28:02 GMT</pubDate>
+  </item><item>
+    <title>这个知识库是怎么搭的</title>
+    <link>https://big-bearc.github.io/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/%E8%BF%99%E4%B8%AA%E7%9F%A5%E8%AF%86%E5%BA%93%E6%98%AF%E6%80%8E%E4%B9%88%E6%90%AD%E7%9A%84</link>
+    <guid>https://big-bearc.github.io/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/%E8%BF%99%E4%B8%AA%E7%9F%A5%E8%AF%86%E5%BA%93%E6%98%AF%E6%80%8E%E4%B9%88%E6%90%AD%E7%9A%84</guid>
+    <description><![CDATA[ 结构 笔记就是文件夹里的 Markdown 文件，文件夹即板块。每篇笔记头部标 publish: true 才会公开，不标就永远留在私有仓库里。 发布流程 在电脑上用 Obsidian（或任何编辑器）写笔记； git push 到私有仓库； GitHub Actions 自动编译公开部分，推到公开站点，约一两分钟生效。 删除 删除先进垃圾箱（逻辑删除），7 天内可恢复，之后自动清除。. ]]></description>
+    <pubDate>Fri, 25 Dec 2026 06:28:02 GMT</pubDate>
+  </item><item>
+    <title>quartz</title>
+    <link>https://big-bearc.github.io/tags/quartz</link>
+    <guid>https://big-bearc.github.io/tags/quartz</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 25 Dec 2026 06:28:46 GMT</pubDate>
+  </item><item>
+    <title>工具</title>
+    <link>https://big-bearc.github.io/tags/%E5%B7%A5%E5%85%B7</link>
+    <guid>https://big-bearc.github.io/tags/%E5%B7%A5%E5%85%B7</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 25 Dec 2026 06:28:46 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
