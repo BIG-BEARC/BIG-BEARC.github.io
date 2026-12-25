@@ -1,5 +1,5 @@
-// kb-pwa service worker (generated at build; version my2r8f8m)
-const CACHE = "kb-pwa-my2r8f8m";
+// kb-pwa service worker (generated at build; version my2sc90h)
+const CACHE = "kb-pwa-my2sc90h";
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => {
   e.waitUntil(
